@@ -1,0 +1,9 @@
+{
+  "extends": "firebase",
+  "rules": [
+    {
+      "origin": ["http://localhost:3000"],
+      "maxAgeSeconds": 3600
+    }
+  ]
+}
